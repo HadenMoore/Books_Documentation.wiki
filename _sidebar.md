@@ -29,6 +29,10 @@
   * [Bash](https://github.com/HadenMoore/Books_Documentation/tree/master/Windows/Bash)
 - [Linux](https://github.com/HadenMoore/Books_Documentation/tree/master/Linux) 
 
+**Cloud** 
+- [Private Cloud](https://github.com/HadenMoore/Books_Documentation/tree/master/Private%20Cloud)
+
+
 **More:** 
 
 - [Computer Network Security](https://github.com/HadenMoore/Books_Documentation/tree/master/Computer%20Network%20Sec)
